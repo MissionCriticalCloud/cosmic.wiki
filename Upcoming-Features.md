@@ -1,5 +1,3 @@
-# Upcoming Features
-
 ### ~~CloudOps: HA Workers (Administrators and Domain Administrators)~~
  - ~~PR: https://github.com/MissionCriticalCloud/cosmic/pull/439~~
 
