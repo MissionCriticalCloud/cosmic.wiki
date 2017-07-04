@@ -1,5 +1,7 @@
 ### ~~CloudOps: HA Workers (Administrators and Domain Administrators)~~
  - ~~PR: https://github.com/MissionCriticalCloud/cosmic/pull/439~~
+ - PR: https://github.com/MissionCriticalCloud/cosmic/pull/471
+ - PR: https://github.com/MissionCriticalCloud/cosmic/pull/486
 
 **NOTE:** This pull request has already been merged.
 
