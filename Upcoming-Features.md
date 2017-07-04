@@ -1,7 +1,8 @@
 ### CloudOps:
  **~~HA Workers (Administrators and Domain Administrators)~~**
  - ~~PR: https://github.com/MissionCriticalCloud/cosmic/pull/439~~
-**NOTE:** This pull request has already been merged.
+
+  **NOTE:** This pull request has already been merged.
 
  **Who Has this IP and Mac address (Administrators and Domain Administrators)**
  - PR: https://github.com/MissionCriticalCloud/cosmic/pull/471
