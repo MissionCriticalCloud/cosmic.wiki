@@ -1,8 +1,8 @@
-## CloudOps:
-### ~~HA Workers (Administrators and Domain Administrators)~~
+### CloudOps:
+ **~~HA Workers (Administrators and Domain Administrators)~~**
  - ~~PR: https://github.com/MissionCriticalCloud/cosmic/pull/439~~
 
-### Who Has this IP and Mac address (Administrators and Domain Administrators)~~
+ **Who Has this IP and Mac address (Administrators and Domain Administrators)**
  - PR: https://github.com/MissionCriticalCloud/cosmic/pull/471
  - PR: https://github.com/MissionCriticalCloud/cosmic/pull/486
 
